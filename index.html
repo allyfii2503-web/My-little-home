@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ed">
+  <title>My Little Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#dashboard"><span class="brand-mark">⌂</span><span><b>My Little Home</b><small>family organizer</small></span></a>
+      <nav id="mainNav" aria-label="Navigasi utama">
+        <a class="nav-link active" href="#dashboard" data-page="dashboard"><span>⌂</span> Beranda</a>
+        <a class="nav-link" href="#finance" data-page="finance"><span>♡</span> Keuangan</a>
+        <a class="nav-link" href="#shopping" data-page="shopping"><span>♧</span> Daftar belanja</a>
+        <a class="nav-link" href="#meals" data-page="meals"><span>☼</span> Meal planner</a>
+        <a class="nav-link" href="#recipes" data-page="recipes"><span>✿</span> Buku resep</a>
+        <a class="nav-link" href="#chores" data-page="chores"><span>⌂</span> Pekerjaan rumah</a>
+        <a class="nav-link" href="#family" data-page="family"><span>♡</span> Profil keluarga</a>
+        <a class="nav-link" href="#weight" data-page="weight"><span>◌</span> Berat badan</a>
+      </nav>
+      <div class="sidebar-note">Pelan-pelan, rumah terasa lebih teratur. 🌷</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div><span class="eyebrow">RUMAH KECIL, CERITA BESAR</span><h1 id="pageTitle">Beranda keluarga</h1></div>
+        <div class="today-pill" id="todayLabel"></div>
+      </header>
+      <section id="pageContent" aria-live="polite"></section>
+      <footer>Made with love · My Little Home</footer>
+    </main>
+  </div>
+
+  <template id="dashboardTemplate">
+    <div class="welcome-card">
+      <div><span class="eyebrow">HELLO, HOME!</span><h2>Hari yang hangat dimulai dari rumah. 🌷</h2><p>Atur kebutuhan keluarga dalam satu tempat kecil yang nyaman.</p></div>
+      <div class="welcome-art" aria-hidden="true">🏡<span>✿</span></div>
+    </div>
+    <div class="stat-grid" id="dashboardStats"></div>
+    <div class="dashboard-grid">
+      <section class="card"><div class="section-heading"><div><span class="eyebrow">TODAY</span><h3>Agenda rumah</h3></div><a href="#chores">Lihat semua →</a></div><div id="dashChores"></div></section>
+      <section class="card"><div class="section-heading"><div><span class="eyebrow">FAMILY BUDGET</span><h3>Ringkasan keuangan</h3></div><a href="#finance">Detail →</a></div><div id="dashFinance"></div></section>
+      <section class="card"><div class="section-heading"><div><span class="eyebrow">MEAL TIME</span><h3>Ide masakan</h3></div><a href="#meals">Cari menu →</a></div><div id="dashMeal"></div></section>
+      <section class="card"><div class="section-heading"><div><span class="eyebrow">SHOPPING</span><h3>Belanja berikutnya</h3></div><a href="#shopping">Buka daftar →</a></div><div id="dashShopping"></div></section>
+    </div>
+  </template>
+</body>
+</html>
