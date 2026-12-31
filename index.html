@@ -52,5 +52,22 @@
       <section class="card"><div class="section-heading"><div><span class="eyebrow">SHOPPING</span><h3>Belanja berikutnya</h3></div><a href="#shopping">Buka daftar →</a></div><div id="dashShopping"></div></section>
     </div>
   </template>
-</body>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("My Little Home siap!"))
+      .catch(error => console.log(error));
+  });
+}
+</script><script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("My Little Home siap!"))
+      .catch(error => console.log(error));
+  });
+}
+
+</script></body>
 </html>
